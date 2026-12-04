@@ -18,7 +18,6 @@ A free Claude skill that tracks expenses, budgets and savings goals.
 - Keeps a CSV ledger you can download and bring back next time
 - Compares monthly spending with your limits
 - Plans savings goals
-- Includes a small Python script for totals; it reads your ledger and budget files and makes no network calls
 
 It does not give financial advice, connect to banks or move money. Check the figures before relying on them. Remove account and card numbers from files before sharing them.
 

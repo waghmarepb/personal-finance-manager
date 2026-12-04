@@ -34,13 +34,9 @@ Remember nothing is saved between chats unless the person keeps the file. Offer 
 
 Budgets are monthly limits per category, stored as JSON: `{"Groceries": 8000, "Dining": 3000}`.
 
-Calculate with the script rather than by hand, because mental arithmetic over many rows goes wrong:
+If you can run code, total the ledger with code rather than by hand, because mental arithmetic over many rows goes wrong. Count only the requested month, subtract refunds from their category, keep income and savings out of spending, and report any row you could not read instead of dropping it silently. If you cannot run code, add up carefully by category.
 
-```
-python scripts/summarize.py ledger.csv --month 2026-11 --budgets budgets.json
-```
-
-`--month` and `--budgets` are optional, but budgets need a month. If code cannot be run, add up carefully by category, then check that category totals equal the overall total.
+Either way, check that category totals equal the overall total.
 
 If the person has no budget, offer one based on their actual spending and income. Treat any rule of thumb (such as 50/30/20) as a starting point, not a requirement. Note when the data covers only part of a month.
 
