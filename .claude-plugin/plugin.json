@@ -1,0 +1,12 @@
+{
+  "name": "personal-finance-manager",
+  "displayName": "Personal Finance Manager",
+  "version": "1.0.0",
+  "description": "Tracks expenses, budgets and savings goals from typed entries, statements or receipts.",
+  "author": { "name": "Pradip Waghmare", "url": "https://github.com/waghmarepb" },
+  "homepage": "https://github.com/waghmarepb/personal-finance-manager",
+  "repository": "https://github.com/waghmarepb/personal-finance-manager",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/waghmarepb/personal-finance-manager/blob/main/PRIVACY.md",
+  "keywords": ["finance", "budget", "expenses", "savings"]
+}
